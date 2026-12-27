@@ -138,7 +138,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "Pay the 50% advance: the work starts. After your advance and all your details, you get 1 to 2 watermarked drafts with your information within 48 hours (standard services)."
+            "Pay the 50% advance: the work starts once I also have all your details. After that, you get 1 to 2 watermarked drafts with your information within 48 hours (standard services)."
           ],
           [
             "li",
@@ -384,6 +384,14 @@ window.AIS_DATA = {
           ],
           [
             "li",
+            "Send all requested changes together in one message and refer to the delivered draft."
+          ],
+          [
+            "li",
+            "If a request is larger than a minor change, I will clarify the scope and quote any extra charge before doing that work."
+          ],
+          [
+            "li",
             "A completely new idea, topic or design is not a revision. It counts as a new order."
           ]
         ],
@@ -398,7 +406,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "Work starts after the 50% advance. The watermark is removed and the final work is delivered after the remaining 50%."
+            "Work starts after I receive the 50% advance and all required details. The watermark is removed and the final work is delivered after the remaining 50%."
           ],
           [
             "li",
@@ -456,7 +464,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "I keep your work files and the information you share for your work for 7 days after your work is finished. After that, I permanently delete them. I do not delete your WhatsApp chats and emails; they stay on those platforms."
+            "I keep your work files and the information you share for your work for 7 days after your work is finished. After that, I permanently delete them. The exception is final work shown in my portfolio as described in the Terms (client information hidden), which stays until you ask me to remove it. I do not delete your WhatsApp chats and emails; they stay on those platforms."
           ],
           [
             "li",
@@ -488,7 +496,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "This website has no sign-up or contact form and does not use analytics or advertising cookies. The only form is the review form on the Reviews page."
+            "This website has no sign-up and does not use analytics or advertising cookies. The inquiry forms only prepare a WhatsApp or email message; the review form on the Reviews page sends your review to me."
           ],
           [
             "li",
@@ -1174,7 +1182,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "50% एडवांस दें: काम शुरू होता है। आपका एडवांस और सारी जानकारी मिलने के बाद 48 घंटे के अंदर (स्टैंडर्ड सेवाओं के लिए) आपकी जानकारी के साथ वॉटरमार्क वाले 1 से 2 ड्राफ्ट मिलते हैं।"
+            "50% एडवांस दें: सारी जानकारी भी मिल जाने पर काम शुरू होता है। उसके बाद 48 घंटे के अंदर (स्टैंडर्ड सेवाओं के लिए) आपकी जानकारी के साथ वॉटरमार्क वाले 1 से 2 ड्राफ्ट मिलते हैं।"
           ],
           [
             "li",
@@ -1222,7 +1230,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "50% एडवांस दें। इस भुगतान के बाद काम शुरू होता है।"
+            "50% एडवांस दें। यह भुगतान और सारी जानकारी मिलने के बाद काम शुरू होता है।"
           ],
           [
             "li",
@@ -1434,7 +1442,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "काम 50% एडवांस के बाद शुरू होता है। बाकी 50% के बाद वॉटरमार्क हटाकर फाइनल काम दिया जाता है।"
+            "काम 50% एडवांस और सारी ज़रूरी जानकारी मिलने के बाद शुरू होता है। बाकी 50% के बाद वॉटरमार्क हटाकर फाइनल काम दिया जाता है।"
           ],
           [
             "li",
@@ -1492,7 +1500,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "आपके काम की फाइलें और काम के लिए आपकी दी गई जानकारी को मैं काम पूरा होने के बाद 7 दिन तक रखता हूँ। उसके बाद उन्हें स्थायी रूप से डिलीट कर दिया जाता है। व्हाट्सऐप चैट और ईमेल को मैं डिलीट नहीं करता; वे उन्हीं प्लेटफ़ॉर्म पर रहते हैं।"
+            "आपके काम की फाइलें और काम के लिए आपकी दी गई जानकारी को मैं काम पूरा होने के बाद 7 दिन तक रखता हूँ। उसके बाद उन्हें स्थायी रूप से डिलीट कर दिया जाता है। अपवाद: नियम और शर्तों के अनुसार पोर्टफोलियो में दिखाया गया फाइनल काम (क्लाइंट की जानकारी छिपाकर) तब तक रहता है जब तक आप उसे हटाने को न कहें। व्हाट्सऐप चैट और ईमेल को मैं डिलीट नहीं करता; वे उन्हीं प्लेटफ़ॉर्म पर रहते हैं।"
           ],
           [
             "li",
@@ -1524,7 +1532,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "इस वेबसाइट पर कोई साइन-अप या कॉन्टैक्ट फॉर्म नहीं है, और यह एनालिटिक्स या विज्ञापन कुकीज़ का उपयोग नहीं करती। रिव्यू पेज पर मौजूद रिव्यू फॉर्म ही इकलौता फॉर्म है।"
+            "इस वेबसाइट पर कोई साइन-अप नहीं है, और यह एनालिटिक्स या विज्ञापन कुकीज़ का उपयोग नहीं करती। पूछताछ के फ़ॉर्म सिर्फ़ व्हाट्सऐप या ईमेल संदेश तैयार करते हैं; रिव्यू पेज का फ़ॉर्म आपका रिव्यू मुझे भेजता है।"
           ],
           [
             "li",
@@ -1574,7 +1582,7 @@ window.AIS_DATA = {
           ],
           [
             "h2",
-            "तय डिलीवरी"
+            "तय डिलीवरेबल्स"
           ],
           [
             "p",
@@ -2011,6 +2019,14 @@ window.AIS_DATA = {
           [
             "p",
             "एक रिवीजन यानी आपके एक संदेश में भेजे गए सारे बदलाव। इसमें डिलीवर किए गए काम के छोटे बदलाव आते हैं, जैसे टेक्स्ट, स्पेलिंग, रंग और लेआउट। बिल्कुल नया आइडिया, विषय या डिज़ाइन रिवीजन नहीं है, उसे नया ऑर्डर माना जाता है।"
+          ],
+          [
+            "p",
+            "मांगे गए सभी बदलाव एक ही संदेश में भेजें और डिलीवर किए गए ड्राफ्ट का ज़िक्र करें।"
+          ],
+          [
+            "p",
+            "अगर कोई अनुरोध छोटे बदलाव से बड़ा है, तो वह काम शुरू करने से पहले उसका दायरा और अतिरिक्त शुल्क स्पष्ट किया जाएगा।"
           ],
           [
             "h2",
