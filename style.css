@@ -1273,3 +1273,9 @@ nav details.sv[open] { flex: 0 1 auto; min-width: 0; max-width: 100%; }
 
 /* Two-column Included / Not included table fits on phones */
 .card .pkt { min-width: 0; }
+
+.fold{display:block;border:1px solid var(--line);border-radius:14px;background:var(--card);margin:10px 0;padding:0 14px}
+.fold>summary{cursor:pointer;padding:16px 0;font-weight:800;color:var(--head)}
+.fold[open]{padding-bottom:14px}
+.fold.choose{padding:18px 14px;font-weight:800;color:var(--head);text-decoration:none}
+.band.foldband{padding-top:2px;padding-bottom:2px;border:0}

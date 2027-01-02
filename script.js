@@ -127,3 +127,5 @@ document.addEventListener("DOMContentLoaded",function(){
   rvInit();
   startInit();
 });
+
+(function(){function o(){var e=document.getElementById(location.hash.slice(1));if(!e)return;for(var p=e;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;e.scrollIntoView()}addEventListener('hashchange',o);addEventListener('load',o)})();
